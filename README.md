@@ -5,8 +5,16 @@ macOS and Alfred with workflow support. No dependencies or network access.
 
 ## Install and use
 
-Run `/usr/bin/python3 build.py`, then open
-`dist/Workflow-Atlas.alfredworkflow` to install it in Alfred.
+[Download the latest release](https://github.com/nigelayen/alfred-workflow-atlas/releases/latest/download/Workflow-Atlas.alfredworkflow)
+and open the file to install it in Alfred.
+
+Or build it from the repository folder:
+
+```sh
+/usr/bin/python3 build.py
+open dist/Workflow-Atlas.alfredworkflow
+```
+
 Type `wf` or `wf query`. Search matches all whitespace-separated words across
 workflow name, keyword, description, category, input title/subtitle, and author.
 Return reopens Alfred with the selected keyword typed in; it never runs the
